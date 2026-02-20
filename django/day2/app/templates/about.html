@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>About Us - 3D Gradient</title>
+
+<style>
+/* ===== BODY BACKGROUND ===== */
+body{
+    margin:0;
+    padding:0;
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background: linear-gradient(135deg,#667eea,#764ba2,#6b8cff);
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* ===== ABOUT CARD ===== */
+.about-card{
+    width:420px;
+    padding:35px;
+    background: linear-gradient(145deg,#ffffff,#e9e9ff);
+    border-radius:22px;
+    box-shadow: 0 25px 50px rgba(0,0,0,0.35);
+    transform-style: preserve-3d;
+    transition: transform 0.6s, box-shadow 0.6s;
+}
+
+/* 3D Hover Effect */
+.about-card:hover{
+    transform: rotateY(-10deg) rotateX(6deg) scale(1.04);
+    box-shadow: 0 40px 80px rgba(0,0,0,0.45);
+}
+
+/* ===== HEADING ===== */
+.about-card h2{
+    text-align:center;
+    color:#4b4b9a;
+    margin-bottom:15px;
+    letter-spacing:1px;
+}
+
+/* ===== SUB HEADING ===== */
+.about-card h4{
+    text-align:center;
+    color:#666;
+    font-weight:500;
+    margin-bottom:20px;
+}
+
+/* ===== PARAGRAPH ===== */
+.about-card p{
+    text-align:justify;
+    color:#444;
+    font-size:15px;
+    line-height:1.7;
+    transition: transform 0.4s;
+}
+
+/* Paragraph hover depth */
+.about-card:hover p{
+    transform: translateZ(15px);
+}
+
+/* ===== SKILL BOX ===== */
+.skills{
+    margin-top:25px;
+    display:flex;
+    justify-content:space-between;
+}
+
+.skill{
+    width:30%;
+    padding:12px;
+    text-align:center;
+    border-radius:12px;
+    background: linear-gradient(135deg,#667eea,#764ba2);
+    color:white;
+    font-size:14px;
+    transition: all 0.4s;
+}
+
+/* Skill hover animation */
+.skill:hover{
+    transform: translateY(-6px) scale(1.08);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.35);
+}
+</style>
+</head>
+
+<body>
+
+<div class="about-card">
+    <h2>About Us</h2>
+    <h4>Creative • Passionate • Reliable</h4>
+
+    <p>
+        We are passionate learners and developers focused on building
+        clean, interactive, and user-friendly web experiences.
+        Our goal is to transform ideas into visually appealing and
+        functional digital solutions using modern technologies.
+    </p>
+
+    <div class="skills">
+        <div class="skill">HTML</div>
+        <div class="skill">CSS</div>
+        <div class="skill">JavaScript</div>
+    </div>
+</div>
+
+</body>
+</html>
